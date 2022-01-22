@@ -8,3 +8,4 @@ Table of contents
 |2|Aniruddh Gudi|karwar road,hubballi|travelling|
 |3|Muttu raj|hospet,bengaluru|badminton|
 |4|Rohit K|KUD road,hubballi|Cricket|
+
